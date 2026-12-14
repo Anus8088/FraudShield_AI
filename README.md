@@ -2,8 +2,8 @@
 
 A machine-learning system that detects fraudulent financial transactions and serves them through a role-based monitoring dashboard (Admin / Sender / Receiver).
 
-> **Course:** Machine Learning (AI-3202) - Complex Computing Activity
-> **Department:** BS Artificial Intelligence, Dawood University of Engineering & Technology, Karachi
+> **Course:** Machine Learning (AI-3202) - Complex Computing Activity  
+> **Department:** BS Artificial Intelligence, Dawood University of Engineering & Technology, Karachi  
 > **Instructor:** Engr. Hamza Farooqui
 
 ## Team
@@ -26,7 +26,7 @@ Fraud is extremely rare compared with normal activity, so accuracy alone is misl
 - **PaySim** - *Synthetic Financial Datasets For Fraud Detection* (Kaggle).
 - 6,362,620 transactions, 8,213 fraudulent, no missing values.
 - The file (`AIML Dataset.csv`, ~471 MB) is **not included in this repository** because of GitHub's file-size limit. Download it from Kaggle and place it next to the notebook to re-run the training.
-- `sample_transactions.csv` is a small sample for trying the batch-upload feature of the dashboard.
+- The dashboard's Batch tab has a **Sample CSV** download button, which gives a small file for trying the batch-upload feature.
 
 ## 3. Lab concepts integrated
 
@@ -120,7 +120,7 @@ streamlit run app.py
 
 | File | Description |
 |---|---|
-| `FraudShield_AI.ipynb` | EDA, feature engineering, model training and evaluation |
+| `FaudSheild.ipynb` | EDA, feature engineering, model training and evaluation |
 | `app.py` | Streamlit dashboard |
 | `fraud_detection_pipeline.pkl` | Trained Random Forest pipeline (preprocessing + model) |
 | `requirements.txt` | Python dependencies |
