@@ -123,7 +123,6 @@ streamlit run app.py
 | `FraudShield_AI.ipynb` | EDA, feature engineering, model training and evaluation |
 | `app.py` | Streamlit dashboard |
 | `fraud_detection_pipeline.pkl` | Trained Random Forest pipeline (preprocessing + model) |
-| `sample_transactions.csv` | Small sample for the batch-upload feature |
 | `requirements.txt` | Python dependencies |
 
 ## 9. Limitations
